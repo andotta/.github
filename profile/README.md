@@ -6,5 +6,5 @@ Andotta Hosting provides game server hosting, including Minecraft servers.
 
 ## Links
 
-- [Website](https://www.andotta.com/en/) · [Deutsch](https://www.andotta.com/de/)
+- [Website (EN)](https://www.andotta.com/en/) · [Website (DE)](https://www.andotta.com/de/)
 - [Legal notice](https://www.andotta.com/en/rights/imprint)
